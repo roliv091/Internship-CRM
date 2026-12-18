@@ -44,3 +44,21 @@ Saved, Applied, OA, Interview, Offer, Rejected, Withdrawn
 ## Docs
 
 - [Architecture and data model](docs/architecture.md)
+
+## Design reference
+
+Reference screens for the UI live in `docs/design/`. Single typeface (Inter), neutral palette, blue for active stages and links only.
+
+| Screen | Image |
+| --- | --- |
+| Sign in | [01-sign-in.png](docs/design/01-sign-in.png) |
+| Board | [02-board.png](docs/design/02-board.png) |
+| Table | [03-table.png](docs/design/03-table.png) |
+| Application detail | [04-application-detail.png](docs/design/04-application-detail.png) |
+| Add application | [05-add-application.png](docs/design/05-add-application.png) |
+| Stats | [06-stats.png](docs/design/06-stats.png) |
+| Contacts | [07-contacts.png](docs/design/07-contacts.png) |
+| Mobile list | [08-mobile-list.png](docs/design/08-mobile-list.png) |
+| Mobile detail | [09-mobile-detail.png](docs/design/09-mobile-detail.png) |
+
+Company names and numbers in the screens are placeholders.
